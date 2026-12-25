@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "I read the sourdough's diary while it cooled by the sink and panicked at what it wrote about me, so I cremated the evidence before anyone could slice it open."
+ENTRY = "I read the sourdough's diary while it cooled by the sink and panicked at what it wrote about me, so I cremated the witness before you could slice it open."
 
 def main():
     os.makedirs("/output", exist_ok=True)
